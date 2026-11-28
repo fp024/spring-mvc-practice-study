@@ -15,10 +15,10 @@
     <maven.compiler.source>${java.version}</maven.compiler.source>
     <maven.compiler.target>${java.version}</maven.compiler.target>
 
-    <spring.version>6.2.19</spring.version>
+    <spring.version>7.1.0</spring.version>
 
     <!-- Logger -->
-    <logback.version>1.6.6</logback.version>
+    <logback.version>1.6.8</logback.version>
 
     <!-- Servlet -->
     <jakarta-inject.version>2.0.1</jakarta-inject.version>
@@ -38,17 +38,17 @@
           https://mybatis.org/spring/ko/index.html
           https://central.sonatype.com/artifact/org.mybatis/mybatis-spring/versions
     -->
-    <mybatis-spring.version>3.0.6</mybatis-spring.version>
+    <mybatis-spring.version>4.1.0</mybatis-spring.version>
 
     <!-- AOP -->
     <aspectj.version>1.9.27</aspectj.version>
 
     <!-- Thymeleaf -->
-    <thymeleaf.version>3.1.5.RELEASE</thymeleaf.version>
+    <thymeleaf.version>3.1.7.RELEASE</thymeleaf.version>
     <thymeleaf-layout-dialect.version>4.0.1</thymeleaf-layout-dialect.version>
 
     <!-- WebJars -->
-    <webjars-locator-core.version>0.59</webjars-locator-core.version>
+    <webjars-locator-lite.version>1.1.5</webjars-locator-lite.version>
     <webjars-jquery.version>4.0.0</webjars-jquery.version>
     <webjars-bootstrap.version>5.3.8</webjars-bootstrap.version>
 
@@ -70,8 +70,8 @@
     <cargo-maven3-plugin.version>1.10.30</cargo-maven3-plugin.version>
     <cargoContextPath>${project.artifactId}</cargoContextPath>
 
-    <cargo.container.id>tomcat10x</cargo.container.id>
-    <cargo.tomcat.version>10.1.61</cargo.tomcat.version>
+    <cargo.container.id>tomcat11x</cargo.container.id>
+    <cargo.tomcat.version>11.0.29</cargo.tomcat.version>
     <cargo.tomcat.download.url><![CDATA[https://repo.maven.apache.org/maven2/org/apache/tomcat/tomcat/${cargo.tomcat.version}/tomcat-${cargo.tomcat.version}.zip]]></cargo.tomcat.download.url>
     <cargo.servlet.port>8080</cargo.servlet.port>
     <cargo.jvmargs><![CDATA[
@@ -243,8 +243,8 @@
     <!-- WebJars -->
     <dependency>
       <groupId>org.webjars</groupId>
-      <artifactId>webjars-locator-core</artifactId>
-      <version>${webjars-locator-core.version}</version>
+      <artifactId>webjars-locator-lite</artifactId>
+      <version>${webjars-locator-lite.version}</version>
     </dependency>
     <dependency>
       <groupId>org.webjars</groupId>
