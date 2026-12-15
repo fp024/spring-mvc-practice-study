@@ -10,6 +10,7 @@
 
   <!-- Application Loggers -->
   <logger name="org.fp024.mvcpractice" level="info" />
+  <logger name="org.fp024.mvcpractice.servlet.listener.JDBCDriverCleaner" level="trace" />
 
   <!-- 3rd party Loggers -->
   <logger name="org.springframework.core" level="info" />
